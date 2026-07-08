@@ -200,16 +200,6 @@ The main persistence logic is in:
 
 You can confirm the DB connection in any of these ways:
 
-### Using MySQL Workbench
-
-- Open the `hcp_crm` schema
-- Run:
-
-```sql
-SELECT 1;
-SELECT * FROM interactions ORDER BY id DESC LIMIT 10;
-SELECT * FROM hcps ORDER BY id DESC LIMIT 10;
-```
 
 ### Using the terminal
 
