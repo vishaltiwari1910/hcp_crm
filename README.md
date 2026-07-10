@@ -249,8 +249,3 @@ git remote add origin https://github.com/your-username/your-repo-name.git
 git push -u origin master
 ```
 
-## Notes
-
-- `.env` files are ignored by Git and should not be committed.
-- The assignment originally mentions `gemma2-9b-it`, but the current Groq default in this project uses a supported model so the agent can run reliably.
-- The backend is designed to work with MySQL for the final demo.
